@@ -1,0 +1,14 @@
+langgraph>=0.2.60
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-groq>=0.2.0
+langchain-google-genai>=2.0.0
+langchain-community>=0.3.0
+openai>=1.50.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+streamlit>=1.39.0
+tavily-python>=0.5.0
+ddgs>=9.0.0
+ipykernel>=6.29.0
